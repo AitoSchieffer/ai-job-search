@@ -44,9 +44,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Analyse du risque de crédit, analyse financière d'entreprises (bilan, compte de résultat, cash-flow, SIG, BFR, CAF, ratios), restructuration de dette, procédures amiables et collectives, gestion de portefeuille clients entreprises
+**Moderate match areas:** Négociation bancaire, présentation en comité des risques, accompagnement de dirigeants, prévisionnels et modélisation financière, reporting, Excel avancé
+**Weak match areas:** Évaluation d'entreprises poussée (DCF, comparables boursiers), montages M&A/LBO structurés, langages de programmation/outils BI avancés
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -58,9 +58,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Analyste risque de crédit / analyste financier en banque de financement des entreprises (2 ans chez Bpifrance)
+**Moderate:** Chargé d'affaires entreprises (relation bancaire, négociation avec dirigeants - composante déjà pratiquée côté risque), management d'équipe (Job Services Kedge, réserve opérationnelle)
+**Entry-level:** Corporate finance / M&A structuré, contrôle de gestion, rôles hors banque/finance d'entreprise
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,19 +91,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Décrocher un premier poste en CDD ou CDI à l'issue de l'alternance chez Bpifrance (fin sept. 2026)
+- Prioritairement : Analyste risque de crédit, Chargé d'affaires entreprises, ou Analyste financier généraliste
+- Continuer à développer l'expertise en analyse du risque de crédit et la relation avec les dirigeants d'entreprise
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: Analyse financière approfondie, évaluation du risque, négociation avec dirigeants/pools bancaires, présentation de dossiers, accompagnement d'entreprises dans leurs projets de financement
+- Tasks that drain: Tâches purement administratives/saisie sans dimension analytique ou relationnelle
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Fin de contrat d'alternance en septembre 2026 (fin du Master Kedge BS) - recherche active pour enchaîner sans interruption
+- **Flexibility**: Ouvert aux CDD et CDI, pas de contrainte de type temps partiel
+- **Professional development**: Pas d'exigences salariales précises au-delà d'éviter un salaire trop bas (évalué au cas par cas selon l'offre) ; ouvert à tout secteur en lien avec les compétences en analyse financière/risque de crédit, pas uniquement la banque traditionnelle
 
 ### 6. Salary Benchmark (Optional)
 

@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Pierre-Samuel Borgeaud
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Pierre-Samuel Borgeaud, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,70 +10,69 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **Name:** Pierre-Samuel Borgeaud
+- **Location:** Marseille, France (recherche limitée à Marseille et ses environs, pas de mobilité géographique. Permis B.)
+- **Languages:** Français (langue maternelle), Anglais (bilingue, TOEIC 885/990)
+- **CV language:** Français
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** En alternance chez Bpifrance (Analyste Financier) jusqu'à septembre 2026, dans le cadre du Master Kedge Business School. Recherche active un poste en CDD ou CDI pour la suite.
+- **LinkedIn headline:** "Analyste Financier - Analyse du risque de crédit | Banque Entreprises"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Master en Management - Finance (Programme Grande École)** (2022-2026) - Kedge Business School
+  - Thesis: N/A (programme grande école, sans mémoire de recherche)
+  - Topics: Finance d'entreprise, analyse financière, gestion des risques
+- **Classe préparatoire économique et commerciale (ECE)** (2019-2021)
+- **Baccalauréat Économique et Social** (2019)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Analyste Financier - Risque & Recouvrement** (Sept. 2024 - Sept. 2026, alternance) - **Bpifrance** (Marseille, France)
+  - Analyse du risque de crédit et évaluation de la solvabilité d'entreprises (TPE à grands groupes) sur des encours de 2 k€ à 20 M€
+  - Instruction de dossiers de réaménagement de dette et de procédures amiables/collectives (16 dossiers de réaménagement, 2 médiations du crédit, 2 procédures de conciliation)
+  - Gestion d'un portefeuille permanent d'environ 50 dossiers et présentation de dossiers devant 4 comités des risques
+- **Responsable Qualité & Audit** (Oct. 2022 - Oct. 2023) - **Job Services, Kedge Business School** (Marseille, France)
+  - Management d'une équipe de 11 personnes, conformité juridique et audit interne
+  - Contribution de 20 000 € de chiffre d'affaires individuel
+- **Sergent, Réserve opérationnelle** (Fév. 2019 - Fév. 2026) - **35e Régiment d'Artillerie Parachutiste** (France / Mali / Guyane)
+  - Encadrement d'une équipe de 8 militaires ; 6 opérations intérieures et 2 opérations extérieures (Mali, Guyane)
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Analyse du risque de crédit, analyse financière d'entreprises (bilan, compte de résultat, cash-flow, SIG, BFR, CAF, ratios), restructuration de dette
+- **Secondary:** Négociation bancaire, présentation en comité des risques, gestion de portefeuille clients, prévisionnels et modélisation financière
+- **Domain:** Banque de financement des entreprises / crédit aux entreprises
+- **Software:** Excel (avancé), Microsoft Office (Word, PowerPoint, Outlook), Microsoft Power Platform
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **TOEIC** - 885/990
+- **TOSA Excel**
+- **Microsoft Certified: Power Platform Fundamentals (PL-900)**
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+Aucune.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+Aucun actuellement.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+<!-- Pas d'évaluation formelle (PI/DISC/Myers-Briggs) - profil déduit de l'expérience professionnelle et militaire, confirmé avec l'utilisateur. Détail complet dans 02-behavioral-profile.md -->
+- **Leadership sous pression** - Encadrement militaire (réserve opérationnelle, opérations extérieures Mali/Guyane)
+- **Management et coordination d'équipe** - 11 personnes (Job Services Kedge), 8 militaires (réserve)
+- **Strengths:** Rigueur analytique, négociation avec dirigeants et pools bancaires, présentation en comité des risques
+- **Growth areas:** Valorisation d'entreprise poussée (DCF, comparables), montages M&A/LBO structurés
+- **Thrives in:** Environnements où la rigueur analytique a un impact concret, mêlant expertise technique et relationnel
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Analyse financière approfondie et évaluation du risque
+- Négociation et accompagnement de dirigeants dans leurs projets de financement
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Banque de financement des entreprises: BNP Paribas, Société Générale, Crédit Agricole, LCL, Banque Populaire
+- Financement public/institutionnel et autres secteurs liés aux compétences (assurance, fintech): Bpifrance et institutions similaires - ouvert à tout secteur en lien avec l'analyse financière/risque de crédit
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Salaire trop bas (évalué au cas par cas selon l'offre, jamais utilisé comme argument dans le CV/lettre)
+- Poste nécessitant un déménagement hors de Marseille et ses environs
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

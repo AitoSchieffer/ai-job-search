@@ -1,75 +1,78 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
-
 ## Installed portal CLIs (primary for `/scrape`)
 
-`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; Danish demos and any skill you add with `/add-portal` are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
+`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`. Market-specific CLIs added via `/add-portal` (HelloWork, Welcome to the Jungle, APEC - in progress) are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
 
-The `site:` query templates in this file are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
+The `site:` query templates in this file are the **WebSearch fallback** - for portals without a CLI, company career pages, or when a CLI fails.
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (French market job boards):
+- **francetravail.fr** - France Travail (service public de l'emploi), le plus gros volume d'offres en France. Recherche via l'API officielle (nécessite un compte développeur sur francetravail.io) ou WebSearch en fallback.
+- **hellowork.com** - généraliste, très grosse couverture tous secteurs en France (CLI à venir via `/add-portal`)
+- **welcometothejungle.com** - plutôt tech/startups, fiches entreprises détaillées (CLI à venir via `/add-portal`)
+- **apec.fr** - spécialisé postes cadres/ingénieurs/managers (CLI à venir via `/add-portal`)
+- **linkedin.com/jobs** - LinkedIn job listings (filtre : France / Marseille) ; couvert par le CLI `linkedin-search`
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for known target companies (banques, institutions financières)
 
 ## Query Categories
 
-Queries are grouped by priority. Each query should be combined with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Each query should be combined with location terms (Marseille / région Sud) where the site supports it.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Analyste risque de crédit
 
-These match your strongest and most desired career direction.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_COUNTRY]
-```
-
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+Correspond directement à l'expérience acquise chez Bpifrance et à la priorité n°1 de Pierre-Samuel.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:francetravail.fr "analyste risque de crédit" Marseille
+site:francetravail.fr "analyste crédit" Marseille
+site:hellowork.com "analyste risque de crédit" Marseille
+site:apec.fr "analyste crédit" Marseille
+site:linkedin.com/jobs "analyste risque de crédit" France
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 2: Analyse financière & restructuration de dette
 
-Adjacent roles you could pivot into.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
-```
-
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+Correspond à l'expertise domaine (analyse financière, suivi de portefeuille, restructuration).
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:francetravail.fr "analyse financière" Marseille OR "Aix-Marseille-Provence"
+site:hellowork.com "restructuration de dette" Marseille
+site:apec.fr "analyste financier" Marseille
+site:linkedin.com/jobs "analyse financière" Marseille France
+```
+
+### Priority 3: Chargé d'affaires entreprises
+
+Rôle adjacent, plus relationnel/commercial - priorité n°2 de Pierre-Samuel.
+
+```
+site:francetravail.fr "chargé d'affaires entreprises" Marseille
+site:hellowork.com "chargé de clientèle professionnels" Marseille
+site:apec.fr "chargé d'affaires entreprises" Marseille
+```
+
+### Priority 4: Analyste financier généraliste (filet large)
+
+Filet plus large pour capter les postes d'analyste financier tous secteurs (pas uniquement bancaire).
+
+```
+site:francetravail.fr "analyste financier" Marseille
+site:hellowork.com "analyste financier" Marseille
+site:welcometothejungle.com "analyste financier" Marseille
+site:apec.fr "analyste financier" "Aix-Marseille-Provence"
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Pierre-Samuel est basé à Marseille et ne souhaite pas déménager. Zones à évaluer lors du filtrage des résultats :
+- Marseille intra-muros (idéal)
+- Aix-en-Provence, Aubagne, Vitrolles, Marignane, Aix-Marseille-Provence (acceptable, ~30 min)
+- Toulon, Salon-de-Provence, Istres (limite, ~45-60 min - à discuter avec l'utilisateur au cas par cas)
+- Paris, Lyon, ou toute offre hors région PACA nécessitant un déménagement (trop loin - à exclure sauf mention explicite contraire)
 
 ## Date Filter
 
@@ -78,4 +81,5 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 ## Adapting Queries
 
 If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+- "/scrape banque" -> Priority 1 + 2 queries, restreintes aux banques traditionnelles
+- "/scrape hors banque" -> Priority 4 queries, élargies à l'assurance/fintech/entreprises non bancaires

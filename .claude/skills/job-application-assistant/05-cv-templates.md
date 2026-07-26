@@ -115,12 +115,16 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Analyste risque de crédit roles:**
+> Analyste financier spécialisé dans l'analyse du risque de crédit et l'accompagnement des entreprises. Fort de deux années d'expérience chez Bpifrance, j'interviens sur l'évaluation financière, la restructuration de dette et l'accompagnement des dirigeants dans leurs projets de financement. Je souhaite aujourd'hui mettre cette expertise au service de l'analyse et du suivi d'un portefeuille de risques entreprises.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Chargé d'affaires entreprises roles:**
+> Analyste financier avec 2 ans d'expérience chez Bpifrance en risque, recouvrement et restructuration de dette. À l'aise dans la relation avec les dirigeants et les partenaires bancaires, j'accompagne les entreprises dans leurs besoins de financement avec des solutions adaptées et sécurisées.
+
+**For Analyste financier généraliste roles:**
+> Analyste financier avec 2 ans d'expérience chez Bpifrance en analyse du risque de crédit et suivi de portefeuilles d'entreprises. Rigoureux, orienté données et force de proposition, j'accompagne la prise de décision à travers des analyses financières approfondies et fiables.
+
+Ces trois profils sont tirés des versions de CV déjà rédigées par Pierre-Samuel avant la mise en place du framework ; la 4e version testée ("Corporate Finance - M&A") a été écartée car elle sur-étendait l'expérience réelle (DCF, comparables, LBO) au-delà de ce qui a été effectivement pratiqué (voir 01-candidate-profile.md).
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
